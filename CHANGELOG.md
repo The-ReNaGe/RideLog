@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.8.3](https://github.com/The-ReNaGe/RideLog/compare/v2.8.2...v2.8.3) (2026-12-25)
+
+
+### Bug Fixes
+
+* **deps:** corrige une faille d'axios pouvant provoquer une erreur non interceptée à l'annulation d'une requête ([8a71827](https://github.com/The-ReNaGe/RideLog/commit/8a718278b42d872838254f78c084f13bb55166cd))
+
 ## [2.8.2](https://github.com/The-ReNaGe/RideLog/compare/v2.8.1...v2.8.2) (2026-11-02)
 
 
